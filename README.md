@@ -1,12 +1,13 @@
-- 👋 Hi, I’m @ayseranacakmak
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning programming languages
-- 💞️ I’m looking to collaborate on...
-- 📫 How to reach me ayseranackmk@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+ Ayşe Rana Çakmak
 
-<!---
-ayseranacakmak/ayseranacakmak is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Third-year Computer Engineering student at KTO Karatay University, Konya, Türkiye.
+
+Research assistant at CoLab (Complex Systems Lab), working on biological
+network analysis.
+
+Interested in: computational biology and in silico prediction —
+specifically, predicting whether a given treatment will work for a given patient.
+
+Currently learning: machine learning, SQL.
+
+📫 ayseranackmk@gmail.com · [LinkedIn](https://www.linkedin.com/in/ayse-rana-cakmak-2b56a6247/)
